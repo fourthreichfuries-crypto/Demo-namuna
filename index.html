@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>Namuna Learning Center</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600&family=Golos+Text:wght@400;600&display=swap">
+<style>
+/* single column, blue hero, course cards, numbered enrolment steps */
+:root{--bg:#f5f7fc;--fg:#14203d;--card:#fff;--line:#d5dcec;--blue:#2447b8;--on:#fff;--sun:#ffc93c;--ink:#14203d}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1528;--fg:#e8edfa;--card:#172139;--line:#2c3a5e;--blue:#2c4fc4;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1528;--fg:#e8edfa;--card:#172139;--line:#2c3a5e;--blue:#2c4fc4;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 "Golos Text",system-ui,sans-serif}
+.w{max-width:880px;margin:auto;padding-left:16px;padding-right:16px}
+h1,h2,h3{line-height:1.25;margin:0;text-wrap:balance}h1,h2{font-family:Unbounded,system-ui,sans-serif}
+h1{font-size:clamp(1.6rem,6vw,2.8rem)}h2{font-size:1.25rem;margin-bottom:16px}p{margin:6px 0}
+.demo{background:var(--sun);color:var(--ink);text-align:center;font-weight:600;font-size:14px;padding:6px 16px}
+header{background:var(--blue);color:var(--on);padding-bottom:48px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:16px 40px}
+button,.btn{font:600 15px "Golos Text",system-ui,sans-serif;border:0;border-radius:6px;padding:10px 18px;background:var(--sun);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+header .btn{margin-top:16px}
+section{padding-block:40px 0}
+ul,ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;padding:0;margin:0;list-style:none}
+li{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px}
+.price{font-weight:600;font-variant-numeric:tabular-nums;margin-top:14px}
+ol{counter-reset:s}ol li::before{counter-increment:s;content:counter(s);font:600 1.6rem Unbounded,sans-serif;display:block;margin-bottom:8px}
+form{display:grid;gap:12px;max-width:440px}label{display:grid;gap:4px}
+input,select,textarea{font:inherit;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);width:100%}
+.scroll{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:8px;margin-top:12px}table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);min-width:90px}tbody tr:last-child td{border:0}
+footer{padding-block:40px;font-size:14px}
+</style>
+<div class="demo"><span data-uz="DEMO: o&#39;ylab topilgan markaz. Narxlar namuna uchun." data-en="DEMO: a made-up center. Prices are examples.">DEMO: o&#39;ylab topilgan markaz. Narxlar namuna uchun.</span></div>
+<header><div class="w"><nav><strong>Namuna</strong><button type="button" id="lang">English</button></nav>
+<h1 data-uz="Maqsadingizga mos kursni toping" data-en="Find the course that fits your goal">Maqsadingizga mos kursni toping</h1>
+<p data-uz="Kichik guruhlarda ingliz tili, matematika va dasturlash darslari." data-en="English, mathematics and programming lessons in small groups.">Kichik guruhlarda ingliz tili, matematika va dasturlash darslari.</p>
+<a class="btn" href="#join" data-uz="Darsga yozilish" data-en="Sign up">Darsga yozilish</a></div></header>
+<main class="w">
+<section><h2 data-uz="Kurslar" data-en="Courses">Kurslar</h2><ul><li><h3 data-uz="Ingliz tili (IELTS)" data-en="English (IELTS)">Ingliz tili (IELTS)</h3><p data-uz="Haftada 3 kun, 90 daqiqa" data-en="3 days a week, 90 minutes">Haftada 3 kun, 90 daqiqa</p><p class="price">450 000 <span data-uz="so&#39;m / oy" data-en="UZS / month">so&#39;m / oy</span></p></li><li><h3 data-uz="Matematika" data-en="Mathematics">Matematika</h3><p data-uz="Haftada 3 kun, 90 daqiqa" data-en="3 days a week, 90 minutes">Haftada 3 kun, 90 daqiqa</p><p class="price">400 000 <span data-uz="so&#39;m / oy" data-en="UZS / month">so&#39;m / oy</span></p></li><li><h3 data-uz="Dasturlash asoslari" data-en="Programming basics">Dasturlash asoslari</h3><p data-uz="Haftada 2 kun, 120 daqiqa" data-en="2 days a week, 120 minutes">Haftada 2 kun, 120 daqiqa</p><p class="price">500 000 <span data-uz="so&#39;m / oy" data-en="UZS / month">so&#39;m / oy</span></p></li></ul></section>
+<section><h2 data-uz="Qanday boshlanadi" data-en="How to start">Qanday boshlanadi</h2><ol><li><h3 data-uz="Bepul daraja testi" data-en="Free placement test">Bepul daraja testi</h3><p data-uz="Bilimingizni aniqlab, mos guruhni tanlaymiz." data-en="We check your level and pick the right group.">Bilimingizni aniqlab, mos guruhni tanlaymiz.</p></li><li><h3 data-uz="Sinov darsi" data-en="Trial lesson">Sinov darsi</h3><p data-uz="Ustoz va guruh bilan tanishasiz." data-en="Meet the teacher and the group.">Ustoz va guruh bilan tanishasiz.</p></li><li><h3 data-uz="Muntazam darslar" data-en="Regular lessons">Muntazam darslar</h3><p data-uz="Har oy natijangiz bo&#39;yicha hisobot olasiz." data-en="You get a progress report every month.">Har oy natijangiz bo&#39;yicha hisobot olasiz.</p></li></ol></section>
+<section><h2 data-uz="Ustozlar va natijalar" data-en="Teachers and results">Ustozlar va natijalar</h2><p data-uz="Quyidagi raqamlar namuna uchun." data-en="The figures below are examples.">Quyidagi raqamlar namuna uchun.</p><div class="scroll"><table><thead><tr><th><span data-uz="Ustoz" data-en="Teacher">Ustoz</span></th><th><span data-uz="Fan" data-en="Subject">Fan</span></th><th><span data-uz="Haftalik soat" data-en="Hours a week">Haftalik soat</span></th><th><span data-uz="O&#39;quvchilar" data-en="Students">O&#39;quvchilar</span></th><th><span data-uz="Natija" data-en="Result">Natija</span></th></tr></thead><tbody><tr><td><span data-uz="Ustoz A" data-en="Teacher A">Ustoz A</span></td><td><span data-uz="Ingliz tili (IELTS)" data-en="English (IELTS)">Ingliz tili (IELTS)</span></td><td>18</td><td>42</td><td><span data-uz="O&#39;rtacha IELTS: 6.5" data-en="Average IELTS: 6.5">O&#39;rtacha IELTS: 6.5</span></td></tr><tr><td><span data-uz="Ustoz B" data-en="Teacher B">Ustoz B</span></td><td><span data-uz="Matematika" data-en="Mathematics">Matematika</span></td><td>15</td><td>36</td><td><span data-uz="O&#39;rtacha test bali: 78%" data-en="Average test score: 78%">O&#39;rtacha test bali: 78%</span></td></tr><tr><td><span data-uz="Ustoz C" data-en="Teacher C">Ustoz C</span></td><td><span data-uz="Dasturlash asoslari" data-en="Programming basics">Dasturlash asoslari</span></td><td>12</td><td>24</td><td><span data-uz="Loyihani tugatgan: 20" data-en="Completed a project: 20">Loyihani tugatgan: 20</span></td></tr></tbody></table></div></section>
+<section id="join"><h2 data-uz="Darsga yozilish" data-en="Sign up">Darsga yozilish</h2>
+<form id="f"><label><span data-uz="Ismingiz" data-en="Your name">Ismingiz</span><input id="name" required></label>
+<label><span data-uz="Kurs" data-en="Course">Kurs</span><select id="course"><option value="ing" data-uz="Ingliz tili (IELTS)" data-en="English (IELTS)">Ingliz tili (IELTS)</option><option value="mat" data-uz="Matematika" data-en="Mathematics">Matematika</option><option value="it" data-uz="Dasturlash asoslari" data-en="Programming basics">Dasturlash asoslari</option></select></label>
+<button><span data-uz="Xabarni nusxalash" data-en="Copy message">Xabarni nusxalash</span></button>
+<textarea id="out" rows="3" readonly hidden></textarea><p id="note" role="status"></p></form></section>
+</main>
+<footer class="w"><p data-uz="Manzil va telefon raqami shu yerda bo&#39;ladi." data-en="The address and phone number go here.">Manzil va telefon raqami shu yerda bo&#39;ladi.</p></footer>
+<script>
+let l="uz";const $=i=>document.getElementById(i);
+$("lang").onclick=()=>{l=l==="uz"?"en":"uz";document.querySelectorAll("[data-uz]").forEach(e=>e.textContent=e.dataset[l]);$("lang").textContent=l==="uz"?"English":"Oʻzbekcha";$("out").hidden=true;$("note").textContent=""};
+$("f").onsubmit=async e=>{e.preventDefault();const c=$("course").selectedOptions[0].textContent,n=$("name").value;
+const m=l==="uz"?`Assalomu alaykum! Ismim ${n}. "${c}" kursiga yozilmoqchiman.`:`Hello! My name is ${n}. I would like to join the ${c} course.`;
+$("out").value=m;$("out").hidden=false;
+try{await navigator.clipboard.writeText(m);$("note").textContent=l==="uz"?"Nusxalandi. Endi markazga Telegram orqali yuboring.":"Copied. Now send it to the center on Telegram."}
+catch{$("out").select();$("note").textContent=l==="uz"?"Xabarni belgilab, nusxalang.":"Select and copy the message."}};
+</script>
+</body>
+</html>
